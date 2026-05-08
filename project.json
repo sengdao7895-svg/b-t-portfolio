@@ -1,0 +1,25 @@
+{
+  "overview": "A stunning, fully responsive personal portfolio website for B&T featuring a digital marketing themed auto-sliding carousel header, collapsible sidebar with personal info and skills, 8 main content sections, 6-language support, dark/light mode, newsletter popup, and floating action buttons.",
+  "features": [
+    "Auto-sliding digital marketing carousel header with navigation",
+    "Collapsible left sidebar with avatar, personal info, and skills bars",
+    "6-language switcher (LAO, Thai, Vietnamese, English, Chinese, Myanmar)",
+    "Dark/Light mode toggle with smooth transitions",
+    "Hero, Skills, Education, Experience, Portfolio, Video/Audio, Banner, and Contact sections",
+    "Newsletter popup modal appearing after 3 seconds",
+    "Floating WhatsApp and Back-to-Top buttons",
+    "Responsive footer with social media icons"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "personal",
+    "digital-marketing",
+    "multilingual",
+    "dark-mode",
+    "responsive",
+    "react",
+    "tailwind"
+  ],
+  "last_updated": "2026-05-08T07:23:11.302Z"
+}
